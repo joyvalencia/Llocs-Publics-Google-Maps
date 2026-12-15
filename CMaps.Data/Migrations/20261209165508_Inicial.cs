@@ -163,6 +163,9 @@ public partial class _20261209165508_Inicial : Migration
     /// <inheritdoc />
     protected override void Down(MigrationBuilder migrationBuilder)
     {
+        migrationBuilder.Sql(
+            "DROP INDEX IX_Llocs_Ubicacio ON Llocs");
+        
         migrationBuilder.DropTable(
             name: "Ressenyes");
 
@@ -175,7 +178,6 @@ public partial class _20261209165508_Inicial : Migration
         migrationBuilder.DropTable(
             name: "Zones");
         
-        migrationBuilder.Sql(
-            "DROP INDEX IX_Llocs_Ubicacio ON Llocs");
+        
     }
 }
