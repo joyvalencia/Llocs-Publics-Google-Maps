@@ -1,5 +1,6 @@
 using CMaps.Data.Entitats;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging;
 
 namespace CMaps.Data;
 
@@ -21,7 +22,8 @@ public class CMapsContext : DbContext
             @"Server=(localdb)\mssqllocaldb;Database=CMaps;"
             + "Trusted_Connection=True",
             sql => sql.UseNetTopologySuite())
-            .UseLazyLoadingProxies();
+            .UseLazyLoadingProxies()
+            .LogTo(Console.WriteLine, LogLevel.Information);
     }
 
     public DbSet<Usuari> Usuaris => Set<Usuari>();
