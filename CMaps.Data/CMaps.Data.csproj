@@ -18,7 +18,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Excepcions\" />
       <Folder Include="Serveis\" />
     </ItemGroup>
 
