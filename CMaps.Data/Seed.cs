@@ -250,7 +250,120 @@ public class Seed
                 ZonaId = 8,
                 IdCreador = 5
             }
-            
         );
+        
+        //ressenya
+        mb.Entity<Ressenya>().HasData(
+            new Ressenya
+            {
+                IdRessenya = 1,
+                LlocId = 1,
+                UsuariID = 2,
+                Neteja = 4,
+                Olor = 5,
+                Privacitat = 3,
+                Comentari = "Molt net i tranquil",
+                Data = new DateTime(2026, 10, 15, 10, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 2, LlocId = 1, UsuariID = 3,
+                Neteja = 5, Olor = 4, Privacitat = 4,
+                Comentari = "Molt agradable",
+                Data = new DateTime(2026, 10, 15, 11, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 3, LlocId = 1, UsuariID = 4,
+                Neteja = 4, Olor = 4, Privacitat = 3,
+                Comentari = "Bon lloc",
+                Data = new DateTime(2026, 10, 15, 12, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 4, LlocId = 1, UsuariID = 5,
+                Neteja = 5, Olor = 5, Privacitat = 4,
+                Comentari = "Molt recomanable",
+                Data = new DateTime(2026, 10, 15, 13, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 5, LlocId = 2, UsuariID = 1,
+                Neteja = 3, Olor = 3, Privacitat = 2,
+                Comentari = "Correcte",
+                Data = new DateTime(2026, 10, 16, 10, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 6, LlocId = 2, UsuariID = 3,
+                Neteja = 4, Olor = 3, Privacitat = 3,
+                Comentari = "Bastant net",
+                Data = new DateTime(2026, 10, 16, 11, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 7, LlocId = 3, UsuariID = 1,
+                Neteja = 3, Olor = 4, Privacitat = 4,
+                Comentari = "Lloc tranquil",
+                Data = new DateTime(2026, 10, 16, 12, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 8, LlocId = 3, UsuariID = 2,
+                Neteja = 2, Olor = 3, Privacitat = 4,
+                Comentari = "Es pot millorar",
+                Data = new DateTime(2026, 10, 16, 13, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 9, LlocId = 4, UsuariID = 5,
+                Neteja = 5, Olor = 4, Privacitat = 5,
+                Comentari = "Bones instal·lacions",
+                Data = new DateTime(2026, 10, 17, 10, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 10, LlocId = 4, UsuariID = 3,
+                Neteja = 4, Olor = 4, Privacitat = 4,
+                Comentari = "Molt correcte",
+                Data = new DateTime(2026, 10, 17, 11, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 11, LlocId = 6, UsuariID = 4,
+                Neteja = 5, Olor = 5, Privacitat = 4,
+                Comentari = "Molt agradable",
+                Data = new DateTime(2026, 10, 17, 12, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 12, LlocId = 6, UsuariID = 2,
+                Neteja = 4, Olor = 5, Privacitat = 3,
+                Comentari = "Bon ambient",
+                Data = new DateTime(2026, 10, 17, 13, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 13, LlocId = 7, UsuariID = 1,
+                Neteja = 4, Olor = 4, Privacitat = 5,
+                Comentari = "Ben cuidat",
+                Data = new DateTime(2026, 10, 18, 10, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 14, LlocId = 8, UsuariID = 4,
+                Neteja = 3, Olor = 4, Privacitat = 3,
+                Comentari = "Acceptable",
+                Data = new DateTime(2026, 10, 18, 11, 0, 0, DateTimeKind.Utc)
+            },
+            new Ressenya
+            {
+                IdRessenya = 15, LlocId = 9, UsuariID = 5,
+                Neteja = 4, Olor = 3, Privacitat = 3,
+                Comentari = "Bona experiència",
+                Data = new DateTime(2026, 10, 18, 12, 0, 0, DateTimeKind.Utc)
+            }
+        );
+          
     }
 }

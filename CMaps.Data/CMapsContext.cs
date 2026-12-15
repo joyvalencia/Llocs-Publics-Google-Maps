@@ -85,5 +85,8 @@ public class CMapsContext : DbContext
         mb.Entity<LlocPublic>()
             .Property(l => l.Ubicacio)
             .HasColumnType("geography");
+        
+        // Seed de dades inicials
+        Seed.Aplicar(mb);
     }
 }
